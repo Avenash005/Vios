@@ -1,0 +1,25 @@
+{
+  "name": "signalboard",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/web",
+    "apps/mobile",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build -w @signalboard/web",
+    "mobile": "npm run start -w @signalboard/mobile",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test:web": "node --test tests/browser.mjs",
+    "export:mobile": "npm run export -w @signalboard/mobile",
+    "export:android": "npm run export -w @signalboard/mobile -- --platform android"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.56.0",
+    "prettier": "^3.10.3",
+    "typescript": "~5.9.2"
+  },
+  "license": "MIT"
+}

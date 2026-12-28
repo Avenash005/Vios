@@ -1,0 +1,181 @@
+{
+  "companies": [
+    {
+      "id": "google",
+      "name": "Google",
+      "field": "Technology"
+    },
+    {
+      "id": "mlh",
+      "name": "Major League Hacking",
+      "field": "Hackathons"
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "field": "Developer tools"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "field": "Open source"
+    },
+    {
+      "id": "linux",
+      "name": "Linux Foundation",
+      "field": "Open source"
+    },
+    {
+      "id": "cern",
+      "name": "CERN",
+      "field": "Research"
+    },
+    {
+      "id": "aws",
+      "name": "Amazon Web Services",
+      "field": "Cloud computing"
+    }
+  ],
+  "items": [
+    {
+      "id": "google-intern",
+      "title": "Software Engineering Internship",
+      "company": "google",
+      "category": "Internship",
+      "description": "Build products at scale alongside Google engineers. Explore student roles across software engineering and infrastructure.",
+      "location": "Multiple locations",
+      "tags": ["Engineering", "Students"],
+      "url": "https://www.google.com/about/careers/applications/students/",
+      "created_at": 1798416000,
+      "source": "Editorial"
+    },
+    {
+      "id": "mlh-season",
+      "title": "MLH Hackathon Season",
+      "company": "mlh",
+      "category": "Hackathon",
+      "description": "Find a student hackathon, meet your teammates, and build something new over a weekend.",
+      "location": "Worldwide",
+      "tags": ["Student hackers", "Weekend"],
+      "url": "https://mlh.io/seasons/2027/events",
+      "created_at": 1798412400,
+      "source": "Editorial"
+    },
+    {
+      "id": "azure-fundamentals",
+      "title": "Azure Fundamentals Certification",
+      "company": "microsoft",
+      "category": "Certification",
+      "description": "Build a foundation in cloud concepts, Azure services, and cloud governance with the AZ-900 learning path.",
+      "location": "Remote",
+      "tags": ["Cloud", "Beginner"],
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
+      "created_at": 1798408800,
+      "source": "Editorial"
+    },
+    {
+      "id": "summer-code",
+      "title": "Google Summer of Code",
+      "company": "google",
+      "category": "Open source",
+      "description": "Work with an open-source community on a mentored software project.",
+      "location": "Remote",
+      "tags": ["Mentorship", "Open source"],
+      "url": "https://summerofcode.withgoogle.com/",
+      "created_at": 1798405200,
+      "source": "Editorial"
+    },
+    {
+      "id": "cern-summer",
+      "title": "Summer Student Programme",
+      "company": "cern",
+      "category": "Research",
+      "description": "Explore physics, engineering, and computing through a summer research project at CERN.",
+      "location": "Geneva, Switzerland",
+      "tags": ["Research", "Students"],
+      "url": "https://careers.cern/summer",
+      "created_at": 1798401600,
+      "source": "Editorial"
+    },
+    {
+      "id": "github-universe",
+      "title": "GitHub Universe",
+      "company": "github",
+      "category": "Event",
+      "description": "Explore the developer conference for people building the future of software together.",
+      "location": "Hybrid",
+      "tags": ["Conference", "Developers"],
+      "url": "https://githubuniverse.com/",
+      "created_at": 1798398000,
+      "source": "Editorial"
+    },
+    {
+      "id": "lf-mentorship",
+      "title": "LFX Mentorship",
+      "company": "linux",
+      "category": "Internship",
+      "description": "Learn from maintainers and contribute to projects across the Linux Foundation ecosystem.",
+      "location": "Remote",
+      "tags": ["Linux", "Mentorship"],
+      "url": "https://mentorship.lfx.linuxfoundation.org/",
+      "created_at": 1798394400,
+      "source": "Editorial"
+    },
+    {
+      "id": "aws-cloud",
+      "title": "AWS Certified Cloud Practitioner",
+      "company": "aws",
+      "category": "Certification",
+      "description": "Prepare for a foundational credential in cloud infrastructure and services.",
+      "location": "Remote",
+      "tags": ["Cloud", "Foundational"],
+      "url": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+      "created_at": 1798390800,
+      "source": "Editorial"
+    }
+  ],
+  "hubs": [
+    {
+      "id": "waterloo",
+      "name": "Waterloo Computer Science Club",
+      "kind": "University hub",
+      "description": "A student-run community for computing at the University of Waterloo.",
+      "discord": "https://csclub.ca/discord",
+      "website": "https://csclub.uwaterloo.ca/"
+    },
+    {
+      "id": "xavier",
+      "name": "SXCA Coders Club",
+      "kind": "Tech club",
+      "description": "A home for student programmers at St. Xavier’s College, Ahmedabad.",
+      "whatsapp": "https://chat.whatsapp.com/GSDXiNnJAugBSQ5R2mOGSU",
+      "website": "https://sxca.edu.in/"
+    }
+  ],
+  "repos": [
+    {
+      "slug": "fastapi/fastapi",
+      "name": "FastAPI",
+      "language": "Python",
+      "description": "Help shape a Python framework for building APIs.",
+      "url": "https://github.com/fastapi/fastapi",
+      "issues": "https://github.com/fastapi/fastapi/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"
+    },
+    {
+      "slug": "microsoft/vscode",
+      "name": "Visual Studio Code",
+      "language": "TypeScript",
+      "description": "Contribute to an editor used by developers worldwide.",
+      "url": "https://github.com/microsoft/vscode",
+      "issues": "https://github.com/microsoft/vscode/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"
+    },
+    {
+      "slug": "pandas-dev/pandas",
+      "name": "pandas",
+      "language": "Python",
+      "description": "Make data analysis more accessible.",
+      "url": "https://github.com/pandas-dev/pandas",
+      "issues": "https://github.com/pandas-dev/pandas/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"
+    }
+  ]
+}

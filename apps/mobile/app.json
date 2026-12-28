@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Signalboard",
+    "slug": "signalboard",
+    "scheme": "signalboard",
+    "version": "0.1.0",
+    "platforms": ["android", "ios"],
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "bundleIdentifier": "org.signalboard.mobile"
+    },
+    "android": {
+      "package": "org.signalboard.mobile"
+    },
+    "plugins": ["expo-secure-store", "expo-web-browser"]
+  }
+}

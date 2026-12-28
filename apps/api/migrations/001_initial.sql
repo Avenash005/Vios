@@ -1,0 +1,12 @@
+CREATE TABLE accounts (id TEXT PRIMARY KEY, provider TEXT NOT NULL, subject TEXT NOT NULL, name TEXT NOT NULL, UNIQUE(provider,subject));
+CREATE TABLE sessions (digest TEXT PRIMARY KEY, account TEXT NOT NULL REFERENCES accounts(id) ON DELETE CASCADE, expires BIGINT NOT NULL);
+CREATE TABLE auth_states (digest TEXT PRIMARY KEY, provider TEXT NOT NULL, binding TEXT NOT NULL, verifier TEXT NOT NULL, challenge TEXT NOT NULL, expires BIGINT NOT NULL);
+CREATE TABLE handoffs (digest TEXT PRIMARY KEY, account TEXT NOT NULL REFERENCES accounts(id), challenge TEXT NOT NULL, expires BIGINT NOT NULL);
+CREATE TABLE companies (id TEXT PRIMARY KEY, name TEXT NOT NULL, field TEXT NOT NULL);
+CREATE TABLE opportunities (id TEXT PRIMARY KEY, title TEXT NOT NULL, company TEXT NOT NULL REFERENCES companies(id), category TEXT NOT NULL, description TEXT NOT NULL, location TEXT NOT NULL, tags TEXT NOT NULL, url TEXT NOT NULL, created_at BIGINT NOT NULL, source TEXT NOT NULL, status TEXT NOT NULL CHECK(status IN ('pending','approved','rejected')), author TEXT REFERENCES accounts(id), reviewer TEXT REFERENCES accounts(id), reviewed_at BIGINT);
+CREATE TABLE bookmarks (account TEXT NOT NULL REFERENCES accounts(id), target TEXT NOT NULL REFERENCES opportunities(id), PRIMARY KEY(account,target));
+CREATE TABLE follows (account TEXT NOT NULL REFERENCES accounts(id), target TEXT NOT NULL REFERENCES companies(id), PRIMARY KEY(account,target));
+CREATE TABLE notifications (id TEXT PRIMARY KEY, account TEXT NOT NULL REFERENCES accounts(id), message TEXT NOT NULL, created_at BIGINT NOT NULL, seen INTEGER NOT NULL DEFAULT 0);
+CREATE INDEX published_feed ON opportunities(status,created_at);
+CREATE INDEX account_notifications ON notifications(account,created_at);
+CREATE INDEX following_company ON follows(target);
